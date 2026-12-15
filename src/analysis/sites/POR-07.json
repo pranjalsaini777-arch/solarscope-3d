@@ -1,0 +1,12 @@
+{
+  "usablePct": 28,
+  "shadePct": 60,
+  "specificYield": 1440,
+  "roofPct": 30,
+  "accessPct": 40,
+  "layout": "narrow strips around tanks",
+  "access": "a tight stair landing",
+  "reason": "Heavy shade loss",
+  "constraint": "Water tanks could split the usable space into narrow strips.",
+  "question": "How wide are the clear strips around the tanks?"
+}

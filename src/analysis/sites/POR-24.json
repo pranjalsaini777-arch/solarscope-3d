@@ -1,0 +1,12 @@
+{
+  "usablePct": 75,
+  "shadePct": 5,
+  "specificYield": 1680,
+  "roofPct": 70,
+  "accessPct": 80,
+  "layout": "a rectangular roof with a step along one edge",
+  "access": "a dedicated staircase",
+  "reason": "Sunny stepped roof",
+  "constraint": "Clearance around the step could shorten the panel rows.",
+  "question": "How much space must stay clear around the step?"
+}

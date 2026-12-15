@@ -1,0 +1,12 @@
+{
+  "usablePct": 80,
+  "shadePct": 5,
+  "specificYield": 1670,
+  "roofPct": 80,
+  "accessPct": 70,
+  "layout": "parallel rows along the angled roof edge",
+  "access": "a shared stairwell",
+  "reason": "Good sun exposure",
+  "constraint": "Drainage paths may reduce the space available for panel rows.",
+  "question": "Which drainage paths must stay clear between panel rows?"
+}

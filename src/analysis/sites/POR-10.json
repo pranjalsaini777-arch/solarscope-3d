@@ -1,0 +1,12 @@
+{
+  "usablePct": 45,
+  "shadePct": 40,
+  "specificYield": 1500,
+  "roofPct": 60,
+  "accessPct": 50,
+  "layout": "two short rows beside a lift overrun",
+  "access": "a shared stairwell",
+  "reason": "Lift overrun shade",
+  "constraint": "The lift overrun could shade the nearest panel row.",
+  "question": "How far does the lift overrun cast its shadow in winter?"
+}

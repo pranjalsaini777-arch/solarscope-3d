@@ -1,0 +1,12 @@
+{
+  "usablePct": 85,
+  "shadePct": 3,
+  "specificYield": 1780,
+  "roofPct": 95,
+  "accessPct": 100,
+  "layout": "an open roof with a slight taper at one end",
+  "access": "a freight lift opening directly onto the roof",
+  "reason": "Direct lift access",
+  "constraint": "The tapered edge may shorten the last row of panels.",
+  "question": "How many panels fit at the narrow end after edge setbacks?"
+}

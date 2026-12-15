@@ -1,0 +1,12 @@
+{
+  "usablePct": 74,
+  "shadePct": 15,
+  "specificYield": 1590,
+  "roofPct": 80,
+  "accessPct": 70,
+  "layout": "long continuous rows",
+  "access": "a shared roof entrance",
+  "reason": "Long panel rows",
+  "constraint": "Service paths could shorten the panel rows.",
+  "question": "Where must service paths remain clear?"
+}

@@ -1,0 +1,12 @@
+{
+  "usablePct": 58,
+  "shadePct": 20,
+  "specificYield": 1560,
+  "roofPct": 60,
+  "accessPct": 60,
+  "layout": "two wings separated by a service duct",
+  "access": "a shared stairwell",
+  "reason": "Duct splits roof",
+  "constraint": "Maintenance clearance around the duct could shorten panel rows on both wings.",
+  "question": "How much space must stay clear on each side of the duct?"
+}

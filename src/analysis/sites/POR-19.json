@@ -1,0 +1,12 @@
+{
+  "usablePct": 70,
+  "shadePct": 25,
+  "specificYield": 1580,
+  "roofPct": 70,
+  "accessPct": 90,
+  "layout": "a clear span that narrows toward the plant room",
+  "access": "a wide staircase leading directly to the roof",
+  "reason": "Plant room shade",
+  "constraint": "The plant room could shade the shortest panel rows.",
+  "question": "How far does the plant room shadow reach in winter?"
+}

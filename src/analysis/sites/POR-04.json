@@ -1,0 +1,12 @@
+{
+  "usablePct": 77,
+  "shadePct": 10,
+  "specificYield": 1660,
+  "roofPct": 90,
+  "accessPct": 70,
+  "layout": "one open stretch of roof",
+  "access": "stairs with one locked door",
+  "reason": "Wide, open roof",
+  "constraint": "The estimate assumes a large clear span. Structural capacity is unknown.",
+  "question": "How much of the open span can support panels?"
+}

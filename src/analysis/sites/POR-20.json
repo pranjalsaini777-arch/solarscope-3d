@@ -1,0 +1,12 @@
+{
+  "usablePct": 36,
+  "shadePct": 55,
+  "specificYield": 1440,
+  "roofPct": 50,
+  "accessPct": 30,
+  "layout": "a small central square",
+  "access": "a narrow ladder hatch",
+  "reason": "Nearby tree shade",
+  "constraint": "Nearby trees could shade much of the small panel area.",
+  "question": "How much of the central square stays sunny through the day?"
+}

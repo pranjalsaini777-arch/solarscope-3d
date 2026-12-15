@@ -1,0 +1,12 @@
+{
+  "usablePct": 24,
+  "shadePct": 60,
+  "specificYield": 1400,
+  "roofPct": 30,
+  "accessPct": 40,
+  "layout": "small gaps between rooftop units",
+  "access": "a narrow stairway",
+  "reason": "Equipment and shade",
+  "constraint": "Equipment shadows and service clearances could leave little room for panels.",
+  "question": "How much unshaded space remains outside the equipment service areas?"
+}

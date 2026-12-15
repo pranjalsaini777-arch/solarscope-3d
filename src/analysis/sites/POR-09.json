@@ -1,0 +1,12 @@
+{
+  "usablePct": 70,
+  "shadePct": 8,
+  "specificYield": 1690,
+  "roofPct": 80,
+  "accessPct": 60,
+  "layout": "an open roof with a few vents",
+  "access": "a shared stairway to the roof",
+  "reason": "Sunlit open roof",
+  "constraint": "Clearance around vents could limit panel placement.",
+  "question": "How much space must stay clear around each vent?"
+}

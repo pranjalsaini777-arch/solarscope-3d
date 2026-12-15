@@ -1,0 +1,12 @@
+{
+  "usablePct": 65,
+  "shadePct": 5,
+  "specificYield": 1680,
+  "roofPct": 70,
+  "accessPct": 40,
+  "layout": "a compact clear section",
+  "access": "a narrow hatch",
+  "reason": "Small, sunny roof",
+  "constraint": "Edge setbacks could leave little room on this small footprint.",
+  "question": "How much roof remains after edge setbacks?"
+}

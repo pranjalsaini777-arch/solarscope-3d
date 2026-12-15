@@ -1,0 +1,12 @@
+{
+  "usablePct": 38,
+  "shadePct": 15,
+  "specificYield": 1570,
+  "roofPct": 70,
+  "accessPct": 60,
+  "layout": "a compact rectangle beside the clotheslines",
+  "access": "a shared staircase",
+  "reason": "Clothes drying area",
+  "constraint": "Drying clothes may require keeping part of the roof clear.",
+  "question": "How much roof space should stay clear for drying clothes?"
+}

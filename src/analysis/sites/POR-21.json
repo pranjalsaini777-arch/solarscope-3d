@@ -1,0 +1,12 @@
+{
+  "usablePct": 78,
+  "shadePct": 10,
+  "specificYield": 1650,
+  "roofPct": 80,
+  "accessPct": 80,
+  "layout": "long clear rows along the roof’s longest edge",
+  "access": "a wide stairwell",
+  "reason": "Long clear rows",
+  "constraint": "Structural joints could interrupt the panel rows.",
+  "question": "Where are the structural joints, and how much clearance does each need?"
+}

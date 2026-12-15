@@ -1,0 +1,12 @@
+{
+  "usablePct": 68,
+  "shadePct": 35,
+  "specificYield": 1540,
+  "roofPct": 80,
+  "accessPct": 90,
+  "layout": "one rectangular panel area",
+  "access": "a wide staircase to the roof",
+  "reason": "Afternoon shade",
+  "constraint": "Shade from the west could reduce afternoon output.",
+  "question": "How far across the roof does the shade reach by 3 pm?"
+}

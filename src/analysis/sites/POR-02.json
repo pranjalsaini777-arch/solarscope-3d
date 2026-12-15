@@ -1,0 +1,12 @@
+{
+  "usablePct": 59,
+  "shadePct": 55,
+  "specificYield": 1580,
+  "roofPct": 60,
+  "accessPct": 40,
+  "layout": "several separate bays",
+  "access": "restricted entry hours",
+  "reason": "Large but shaded",
+  "constraint": "Shade across the separate bays could limit output.",
+  "question": "Which bays stay clear of shade through the day?"
+}

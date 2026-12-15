@@ -1,0 +1,13 @@
+{
+  "usablePct": 39,
+  "shadePct": 60,
+  "specificYield": 1440,
+  "roofPct": 50,
+  "accessPct": 30,
+  "accessUnknown": true,
+  "layout": "a long roof that tapers at one end",
+  "access": "a conservative fallback for missing entry details",
+  "reason": "Shaded, tapered roof",
+  "constraint": "Heavy shade could limit output even at the wider end.",
+  "question": "Who can arrange roof access for a shade survey?"
+}

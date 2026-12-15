@@ -1,0 +1,12 @@
+{
+  "usablePct": 45,
+  "shadePct": 40,
+  "specificYield": 1450,
+  "roofPct": 50,
+  "accessPct": 40,
+  "layout": "several vents",
+  "access": "a small roof hatch",
+  "reason": "Space around vents",
+  "constraint": "Vents may need more clearance than assumed.",
+  "question": "How much clearance do the vents require?"
+}

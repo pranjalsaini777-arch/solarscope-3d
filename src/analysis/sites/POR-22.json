@@ -1,0 +1,12 @@
+{
+  "usablePct": 44,
+  "shadePct": 15,
+  "specificYield": 1550,
+  "roofPct": 60,
+  "accessPct": 50,
+  "layout": "a single narrow panel row",
+  "access": "a walkway along the parapet",
+  "reason": "Narrow roof",
+  "constraint": "A safety walkway could take up much of the roof width.",
+  "question": "How much width remains for panels after allowing for the parapet and walkway?"
+}

@@ -1,0 +1,13 @@
+{
+  "usablePct": 26,
+  "shadePct": 50,
+  "specificYield": 1380,
+  "roofPct": 40,
+  "accessPct": 30,
+  "accessUnknown": true,
+  "layout": "scattered equipment",
+  "access": "a conservative fallback for missing entry details",
+  "reason": "Access unknown",
+  "constraint": "The entry route and available working space need confirmation.",
+  "question": "Who can arrange access for a roof survey?"
+}

@@ -1,0 +1,12 @@
+{
+  "usablePct": 22,
+  "shadePct": 65,
+  "specificYield": 1420,
+  "roofPct": 40,
+  "accessPct": 30,
+  "layout": "one narrow strip of roof",
+  "access": "a narrow maintenance walkway",
+  "reason": "Narrow and shaded",
+  "constraint": "Edge clearances and the walkway could leave too little width for a single panel row.",
+  "question": "How wide is the unshaded strip after allowing for edge clearances and the walkway?"
+}

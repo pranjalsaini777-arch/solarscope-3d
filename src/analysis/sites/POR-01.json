@@ -1,0 +1,12 @@
+{
+  "usablePct": 56,
+  "shadePct": 30,
+  "specificYield": 1510,
+  "roofPct": 70,
+  "accessPct": 60,
+  "layout": "two clear sections",
+  "access": "a shared stairwell",
+  "reason": "Two roof sections",
+  "constraint": "A gap between sections could complicate cable routing.",
+  "question": "Can both sections share a cable route?"
+}

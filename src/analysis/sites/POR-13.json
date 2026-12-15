@@ -1,0 +1,12 @@
+{
+  "usablePct": 52,
+  "shadePct": 25,
+  "specificYield": 1550,
+  "roofPct": 60,
+  "accessPct": 60,
+  "layout": "a long roof that narrows at one end",
+  "access": "a shared stairwell",
+  "reason": "Taper limits rows",
+  "constraint": "The taper could shorten panel rows near the narrow end.",
+  "question": "How many panels fit across the narrow end after edge setbacks?"
+}
